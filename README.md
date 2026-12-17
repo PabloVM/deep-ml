@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**221** solved · 156 problems · 5 labs · 60 math · 0 intuition
+**222** solved · 156 problems · 5 labs · 60 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -243,6 +243,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-10-28 | [solution](math/0026-maximum-likelihood-and-map) |
 | [Properties of Estimators: Bias, Consistency, Efficiency](https://www.deep-ml.com/math-problems/74) | hard | 2026-10-30 | [solution](math/0074-properties-of-estimators-bias-consistency-efficiency) |
 | [Ridge vs Lasso: Constraint Geometry and Soft-Thresholding](https://www.deep-ml.com/math-problems/94) | hard | 2026-10-28 | [solution](math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Try the unknown](https://www.deep-ml.com/intuition/try-the-unknown) | easy | 2026-12-17 | [solution](intuition/try-the-unknown-try-the-unknown) |
 
 ---
 
