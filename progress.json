@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T16:31:35.460Z",
+  "generated_at": "2026-12-17T16:39:24.647Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -2742,6 +2742,17 @@
       "path": "math/0155-the-fourier-transform-and-the-convolution-theorem",
       "first_solved_at": "2026-11-19T16:31:33.730Z",
       "last_pushed_at": "2026-11-19T16:31:33.730Z"
+    },
+    "math:133": {
+      "kind": "math",
+      "id": "133",
+      "title": "Attention as a Soft Dictionary Lookup",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/133",
+      "path": "math/0133-attention-as-a-soft-dictionary-lookup",
+      "first_solved_at": "2026-12-17T16:39:23.993Z",
+      "last_pushed_at": "2026-12-17T16:39:23.993Z"
     }
   }
 }
